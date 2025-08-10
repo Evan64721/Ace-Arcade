@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">  
+  <title>Evan's Games</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 2rem;
+      font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+      background: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80') center center / cover no-repeat fixed;
+      color: red;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      text-shadow: 2px 2px 4px #000;
+      font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+    }
+
+    .logo {
+      width: 200px;
+      max-width: 90%;
+      margin-bottom: 1rem;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0;
+      overflow-x: auto;
+      padding: 2rem 0;
+    }
+
+    .card {
+      position: relative;
+      background-color: white;
+      color: black;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+      padding: 2rem;
+      width: 160px;
+      height: 250px;
+      margin-left: -60px;
+      transform: rotate(var(--rotate));
+      transition: z-index 0.3s ease, box-shadow 0.3s ease;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: crosshair;
+      text-align: center;
+    }
+
+    .card:hover {
+      z-index: 100;
+      box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    a.card {
+      text-decoration: none;
+    }
+
+    .card.red {
+      color: red;
+    }
+
+    .card-label {
+      color: black;
+    }
+
+    .suit-top-left,
+    .suit-bottom-right {
+      position: absolute;
+      font-size: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1;
+    }
+
+    .suit-top-left {
+      top: 8px;
+      left: 10px;
+    }
+
+    .suit-bottom-right {
+      bottom: 8px;
+      right: 10px;
+    }
+
+    .suit-bottom-right .rank {
+      margin-top: 4px;
+      transform: rotate(180deg);
+    }
+
+    .rank {
+      font-size: 1.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        width: 140px;
+        height: 250px;
+        font-size: 16px;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <img src="https://static.vecteezy.com/system/resources/previews/023/849/264/non_2x/game-logo-design-video-game-emblems-set-joystick-gamer-logo-vector.jpg" alt="Evan's Logo" class="logo">
+  <h1>Evan's Games</h1>
+
+  <div class="container">
+    <a href="https://littlealchemy.com/" class="card" style="--rotate: -10deg">
+      <span class="suit-top-left"><div class="rank">A</div>♠️</span>
+      <span class="suit-bottom-right">♠️<div class="rank">A</div></span>
+      <div class="card-label">Little Alchemy</div>
+    </a>
+    <a href="https://littlealchemy2.com/" class="card red" style="--rotate: -10deg">
+      <span class="suit-top-left"><div class="rank">2</div>♦️</span>
+      <span class="suit-bottom-right">♦️<div class="rank">2</div></span>
+      <div class="card-label">Little Alchemy 2</div>
+    </a>
+    <a href="https://classroomart.vercel.app/" class="card" style="--rotate: -5deg">
+      <span class="suit-top-left"><div class="rank">3</div>♣️</span>
+      <span class="suit-bottom-right">♣️<div class="rank">3</div></span>
+      <div class="card-label">Art Class</div>
+    </a>
+    <a href="https://quickdraw.withgoogle.com/#details" class="card red" style="--rotate: 0deg">
+      <span class="suit-top-left"><div class="rank">4</div>♥️</span>
+      <span class="suit-bottom-right">♥️<div class="rank">4</div></span>
+      <div class="card-label">Quick, Draw!</div>
+    </a>
+    <a href="https://unblocked-games.school/class/Poly-Track" class="card" style="--rotate: 5deg">
+      <span class="suit-top-left"><div class="rank">5</div>♠️</span>
+      <span class="suit-bottom-right">♠️<div class="rank">5</div></span>
+      <div class="card-label">Polytrack</div>
+    </a>
+    <a href="https://unblocked-games.school/" class="card red" style="--rotate: 10deg">
+      <span class="suit-top-left"><div class="rank">6</div>♦️</span>
+      <span class="suit-bottom-right">♦️<div class="rank">6</div></span>
+      <div class="card-label">Duck Games</div>
+    </a>
+    <a href="https://www.cbc.ca/kids/games/all" class="card" style="--rotate: 15deg">
+      <span class="suit-top-left"><div class="rank">7</div>♣️</span>
+      <span class="suit-bottom-right">♣️<div class="rank">7</div></span>
+      <div class="card-label">CBC Games</div>
+    </a>
+    <a href="https://neal.fun/" class="card red" style="--rotate: 20deg">
+      <span class="suit-top-left"><div class="rank">8</div>♥️</span>
+      <span class="suit-bottom-right">♥️<div class="rank">8</div></span>
+      <div class="card-label">Neal Games</div>
+    </a>
+    <a href="https://neave.com/" class="card" style="--rotate: 25deg">
+      <span class="suit-top-left"><div class="rank">9</div>♠️</span>
+      <span class="suit-bottom-right">♠️<div class="rank">9</div></span>
+      <div class="card-label">Neave Int.</div>
+    </a>
+    <a href="https://yandex.com/games/tag/unblocked_895" class="card red" style="--rotate: 30deg">
+      <span class="suit-top-left"><div class="rank">10</div>♦️</span>
+      <span class="suit-bottom-right">♦️<div class="rank">10</div></span>
+      <div class="card-label">Yandex games</div>
+    </a>
+    <a href="https://clickclickclick.click/" class="card" style="--rotate: 35deg">
+      <span class="suit-top-left"><div class="rank">J</div>♣️</span>
+      <span class="suit-bottom-right">♣️<div class="rank">J</div></span>
+      <div class="card-label">Click the button</div>
+    </a>
+  </div>
+
+</body>
+</html>
